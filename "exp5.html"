@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Webpage using DOM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f4f4f4;
+        }
+
+        #content {
+            font-size: 24px;
+            margin: 20px;
+            padding: 20px;
+            background-color: white;
+            display: inline-block;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Dynamic Content Update</h1>
+
+    <div id="content">
+        Click the button to change this text!
+    </div>
+
+    <br>
+
+    <button onclick="updateContent()">Click Me</button>
+
+    <script>
+        function updateContent() {
+            // Selecting element using DOM
+            var element = document.getElementById("content");
+
+            // Updating text
+            element.innerHTML = "🎉 Content Updated Successfully!";
+
+            // Changing style dynamically
+            element.style.color = "green";
+            element.style.backgroundColor = "#e6ffe6";
+        }
+    </script>
+
+</body>
+</html>
